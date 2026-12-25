@@ -150,7 +150,7 @@ Save subtitle files as UTF-8, the usual encoding for Hindi text. On YouTube, ope
 | Hindi to Hinglish converter (made by the author of this repo) | Free, in the browser, no sign-up: turns Devanagari text or an SRT/VTT file into Hinglish and keeps every timing line ([Hindi to Hinglish converter](https://shabd.io/guides/hindi-to-hinglish-converter)). |
 | Shabd, shabd.io (made by the author of this repo) | Writes Hindi speech straight into Roman Hinglish or Devanagari with a time for every word, then animates it. Works in the browser on a computer or phone, and as an extension for Premiere Pro and After Effects. SRT and VTT exports never carry a watermark ([Hinglish subtitle generator](https://shabd.io/guides/hinglish-subtitle-generator)). |
 
-To try Shabd, one video up to 1 minute needs no sign-up, and a new account gets 2 free minutes once. Current plans are on [shabd.io/pricing](https://shabd.io/pricing). Shabd's own accuracy test (1 December 2026, 25 read sentences a language) found 96% of Hindi words right as Roman Hinglish captions; the method and limits are on the [Indian language caption accuracy test](https://shabd.io/guides/indian-language-caption-accuracy-test) page. For other apps, see this [comparison of caption apps for Reels in India](https://shabd.io/guides/best-hinglish-caption-app).
+To try Shabd, one video up to 1 minute needs no sign-up, and every account gets 2 free minutes a month (they come back on the 1st; unused ones do not carry over). Current plans are on [shabd.io/pricing](https://shabd.io/pricing). Shabd's own accuracy test (1 December 2026, 25 read sentences a language) found 96% of Hindi words right as Roman Hinglish captions; the method and limits are on the [Indian language caption accuracy test](https://shabd.io/guides/indian-language-caption-accuracy-test) page. For other apps, see this [comparison of caption apps for Reels in India](https://shabd.io/guides/best-hinglish-caption-app).
 
 ## Further reading
 
@@ -162,7 +162,7 @@ To try Shabd, one video up to 1 minute needs no sign-up, and a new account gets 
 
 ## Disclosure
 
-This repository is written by the maker of Shabd (shabd.io), an Indian caption app. Where Shabd is mentioned, that is why. Facts and numbers here come from the guides on shabd.io as of 14 December 2026; the linked pages carry the latest versions.
+This repository is written by the maker of Shabd (shabd.io), an Indian caption app. Where Shabd is mentioned, that is why. Facts and numbers here come from the guides on shabd.io as of 14 December 2026 (free minutes checked on 26 December 2026); the linked pages carry the latest versions.
 
 Corrections are welcome. Open an issue if a spelling in the word list reads wrong to you, and say which spelling your audience uses.
 
